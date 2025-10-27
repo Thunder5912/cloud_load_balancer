@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cloud Resource Load Balancer — Random</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Cloud Resource Load Balancer</h1>
+    <p class="subtitle">Random distribution simulation • Dark Modern Theme</p>
+  </header>
+
+  <main class="container">
+    <section class="controls card">
+      <div class="control-row">
+        <label for="serversRange">Servers: <span id="serverCountLabel">4</span></label>
+        <input id="serversRange" type="range" min="2" max="8" value="4" />
+      </div>
+      <div class="control-row">
+        <label for="rate">Request rate (req/sec): <span id="rateLabel">2</span></label>
+        <input id="rate" type="range" min="1" max="10" value="2" />
+      </div>
+      <div class="buttons">
+        <button id="startBtn" class="primary">Start</button>
+        <button id="stopBtn" class="ghost" disabled>Stop</button>
+        <button id="resetBtn" class="danger">Reset</button>
+      </div>
+      <div class="legend">
+        <strong>Algorithm:</strong> Random (each request assigned to a random server)
+      </div>
+    </section>
+
+    <section class="servers card" id="serversArea" aria-live="polite">
+      <!-- servers will be injected here -->
+    </section>
+
+    <section class="log card">
+      <div class="log-header">
+        <h3>Live Request Log</h3>
+        <button id="clearLog" class="ghost small">Clear</button>
+      </div>
+      <div id="logArea" class="log-area"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>Made for college mini project • Random Load Balancer Simulation</div>
+    <div class="links">Deploy: <code>GitHub Pages / Vercel</code></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
