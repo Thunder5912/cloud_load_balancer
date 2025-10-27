@@ -1,34 +1,113 @@
-# Cloud Resource Load Balancer (Random)
+# ☁️ Cloud Resource Load Balancer
 
-**Mini project — Visual simulation**
 
-This is a lightweight front-end simulation of a cloud load balancer using the **Random** algorithm. It's built with plain HTML, CSS, and JavaScript. The simulator shows multiple virtual servers, assigns incoming requests randomly, and displays live logs and load bars.
+A **cloud resource load balancer simulation** built using **HTML, CSS, and JavaScript**.
+This mini project visually demonstrates how a **random load balancing algorithm** distributes incoming client requests across multiple servers.
 
-## Features
-- Random request distribution among servers
-- Adjustable server count (2–8) and request rate (1–10 req/sec)
-- Animated request bubbles and live request log
-- Dark modern theme suitable for demos and presentations
-- One-file deployable to GitHub Pages or Vercel (static site)
+🎯 **Live Application:**
+👉 [https://cloud-load-balancer.vercel.app/](https://cloud-load-balancer.vercel.app/)
 
-## How to run locally
-1. Clone or download the project and open `index.html` in any modern browser.
-2. Adjust server count and request rate using sliders.
-3. Click **Start** to begin simulation; **Stop** to pause; **Reset** to clear counts.
+---
 
-## Files
-- `index.html` — Main UI
-- `style.css` — Dark modern theme styling
-- `script.js` — Random load balancer logic and UI interactions
-- `README.md` — This documentation
+## 🌐 Overview
 
-## Deployment
-- **GitHub Pages:** create a repo, push files to `main` branch, enable GitHub Pages in repo settings (serve from root).
-- **Vercel:** import the GitHub repo in Vercel and deploy as a static site.
+In real-world cloud systems, load balancers evenly distribute traffic to prevent server overload and ensure high availability.
+This project provides a **visual simulation** of that process — each request is randomly assigned to one of the available servers.
 
-## Notes for submission
-- Explain the algorithm: Random balancing selects a server uniformly at random for each incoming request. It’s simple but can lead to uneven distribution compared to Round Robin or Least Connections.
-- Discuss improvements: weighted random, health checks, sticky sessions, least-connections, consistent hashing.
+### ✨ Features
 
-## Author
-**Ajay Prabu RK** — College mini project submission
+* Randomized request distribution algorithm
+* Real-time request logging and live counters
+* Start/Stop control for simulation
+* Glassmorphism-inspired dark theme
+* Responsive design for desktop & mobile
+
+---
+
+## 🧩 Example Output
+
+```
+Request #1 → Server 2
+Request #2 → Server 4
+Request #3 → Server 1
+Request #4 → Server 3
+...
+```
+
+Each request is displayed in real time and visually assigned to one of the server boxes.
+
+---
+
+## 🛠️ Tech Stack
+
+| Component                | Description                          |
+| ------------------------ | ------------------------------------ |
+| **HTML5**                | Structure of the web interface       |
+| **CSS3**                 | Dark modern theme and animations     |
+| **JavaScript (Vanilla)** | Core logic for random load balancing |
+
+---
+
+## 📁 Folder Structure
+
+```
+cloud-load-balancer/
+├── index.html     # Main web page
+├── style.css      # Styling and animations
+├── script.js      # Random load balancing logic
+└── README.md      # Project documentation
+```
+
+---
+
+## 🚀 Run Locally
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/yourusername/cloud-load-balancer.git
+   ```
+2. Open `index.html` in your browser.
+   That’s it! 🖥️
+
+---
+
+## 🌈 Deployment (Vercel)
+
+This project is deployed using **Vercel** for free hosting.
+You can deploy your own fork easily:
+
+1. Push your repo to GitHub
+2. Go to [vercel.com](https://vercel.com) → **Import Project**
+3. Select your GitHub repository
+4. Click **Deploy** 🚀
+5. Done! Your project will be live with an HTTPS link.
+
+---
+
+## 🧠 Concept Behind Load Balancing
+
+A **load balancer** distributes incoming client requests among several servers to:
+
+* Improve performance
+* Prevent single-server overload
+* Increase fault tolerance
+
+In this simulation, the **Random Load Balancing Algorithm** is used:
+
+```js
+selectedServer = Math.floor(Math.random() * totalServers);
+```
+
+Each request is assigned randomly, simulating unpredictable but fair load distribution.
+
+---
+
+## 🖋️ Author
+
+**Ajay Prabu RK**
+📧 Contact: via [GitHub Issues](https://github.com/yourusername/cloud-load-balancer/issues)
+
+---
+
+⭐ If you found this project useful, please **star the repository** to support my work!
