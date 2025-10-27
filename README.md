@@ -105,8 +105,9 @@ Each request is assigned randomly, simulating unpredictable but fair load distri
 
 ## 🖋️ Author
 
-**Ajay Prabu RK**
-📧 Contact: via [GitHub Issues](https://github.com/yourusername/cloud-load-balancer/issues)
+Adithya M
+Adithya R
+Aditya Sathyanarayanan 
 
 ---
 
